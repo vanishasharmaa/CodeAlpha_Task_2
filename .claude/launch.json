@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "netflix-dashboard",
+      "runtimeExecutable": "C:\\Users\\vanis\\.local\\bin\\uv.exe",
+      "runtimeArgs": ["run", "streamlit", "run", "dashboard.py", "--server.headless", "true", "--server.port", "8502"],
+      "port": 8502
+    }
+  ]
+}

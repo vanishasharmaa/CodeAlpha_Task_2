@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv init:*)",
+      "Bash(pip --version)",
+      "Bash(curl -LsSf https://astral.sh/uv/install.sh)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -Command \"irm https://astral.sh/uv/install.ps1 | iex\")",
+      "Bash(export PATH=\"$PATH:/c/Users/vanis/.local/bin\")",
+      "Bash(uv --version)",
+      "Bash(uv add:*)",
+      "Bash(uv run:*)",
+      "Bash(PYTHONIOENCODING=utf-8 uv run python main.py)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(taskkill //F //IM streamlit.exe)",
+      "Bash(taskkill //F //IM python.exe //FI 'WINDOWTITLE eq streamlit*')",
+      "Bash(netstat -ano)"
+    ]
+  }
+}
